@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema CRUD - SQLite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-card">
+      <div class="card-header-modern">
+        <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+        <h2>Registro de Nuevo Usuario</h2>
+      </div>
+
+      <form action="guardar.php" method="POST" class="modern-form">
+        <div class="form-floating">
+          <input 
+            type="text" 
+            id="nombre" 
+            name="nombre" 
+            placeholder=" " 
+            required
+            autocomplete="name"
+          >
+          <label for="nombre">Nombre Completo</label>
+        </div>
+
+        <div class="form-floating">
+          <input 
+            type="email" 
+            id="correo" 
+            name="correo" 
+            placeholder=" " 
+            required
+            autocomplete="email"
+          >
+          <label for="correo">Correo Electrónico</label>
+        </div>
+
+        <button type="submit" class="btn-gradient">
+          </svg>
+          Guardar Usuario
+        </button>
+      </form>
+    </div>
+
+    <div class="actions-grid">
+      <a href="usuarios.php" class="action-card">
+        <svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+        <span>Ver Usuarios</span>
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>
